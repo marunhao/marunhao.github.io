@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price List</title>
+    <style>
+        nav {
+            background: #ffffff;
+            border-bottom: 3px solid #3474E6;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            border-radius: 12px;
+        }
+        .brand { font-weight: bold; font-size: 18px; color: #1d4ed8; }
+        nav a { margin-left: 18px; color: #3474E6; text-decoration: none; font-weight: 600; }
+        nav a:hover { color: #1E40AF; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8ff;
+            color: #1e293b;
+            margin: 0;
+            padding: 30px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 3px 12px rgba(37, 99, 235, 0.15);
+        }
+        h1 {
+            color: #1d4ed8;
+            margin-bottom: 16px;
+        }
+        p {
+            line-height: 1.7;
+            color: #334155;
+            margin-bottom: 12px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 560px;
+            margin: 16px 0;
+        }
+        th, td {
+            border: 1px solid #93c5fd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #bfdbfe;
+            color: #1e3a8a;
+        }
+        tr:nth-child(even) td {
+            background-color: #eff6ff;
+        }
+        img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+            margin-top: 16px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #F59E0B;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn:hover { background: #D97706; }
+    </style>
+</head>
+<body>
+    <!-- Price table and campus service notice -->
+    <nav>
+        <span class="brand">Campus Runner</span>
+        <span class="menu">
+            <a href="index.html ">Home</a>
+            <a href="page2.html">Services</a>
+            <a href="page3.html">Price</a>
+        </span>
+    </nav>
+
+    <div class="container">
+        <h1>Price Table</h1>
+        <p>The table below shows the basic service fee for each type of errand. The fee covers the runner's time and the trip inside campus. Any product price, such as snacks or printing costs, is paid separately and is shown to you before the order is confirmed.</p>
+        <p>Prices are simple and fixed for short distances on campus. If the task is larger or takes longer, the runner will discuss the final price with you before starting.</p>
+
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Package pickup</td>
+                <td>Pick up a parcel from the package point and deliver it on campus</td>
+                <td>2 €</td>
+            </tr>
+            <tr>
+                <td>Snack &amp; drink delivery</td>
+                <td>Buy snacks or drinks from the campus shop or canteen</td>
+                <td>3 €</td>
+            </tr>
+            <tr>
+                <td>Document printing &amp; delivery</td>
+                <td>Print a small document and deliver the paper copy</td>
+                <td>2.5 €</td>
+            </tr>
+            <tr>
+                <td>Small item delivery</td>
+                <td>Send a small item between two campus buildings</td>
+                <td>2.5 €</td>
+            </tr>
+        </table>
+
+        <p>Notice: campus service only. Same-day delivery is available when the time slot is open. For questions, you can contact Campus Runner by email: campusrunner@example.com.</p>
+
+        <img src="price-image.png" alt="Campus Runner">
+
+        <p><a class="btn" href="index.html">Back to Home</a></p>
+    </div>
+</body>
+</html>
